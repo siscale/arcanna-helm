@@ -75,6 +75,9 @@ serviceConfigs:
     workflow_validation:
       enabled: true
       interval: 900
+    workflow_trash_cleanup:
+      enabled: true
+      interval: 86400
 
   exposer: |-
     port: 9666
