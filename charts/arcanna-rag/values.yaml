@@ -16,6 +16,9 @@ resources:
     cpu: "4000m"
     memory: "10Gi"
 
+# Torch sizes its thread pool to the node's cores, not to limits.cpu; keep this equal to limits.cpu.
+cpuThreads: "4"
+
 # ── Storage ──────────────────────────────────────────────────────────
 storagePvc:
   size: 20Gi
